@@ -1,0 +1,138 @@
+.lgtech { background: #0b0b0d; color: #eef0f2; font-size: 14px; }
+.lgtech headerbar { background: #0b0b0d; border: none; box-shadow: none; min-height: 54px; padding: 0 10px; color: #eef0f2; }
+.lgtech button { background: #24272c; color: #eef0f2; border: 1px solid transparent; border-radius: 3px; box-shadow: none; text-shadow: none; padding: 7px 14px; min-height: 20px; font-weight: 600; }
+.lgtech button:hover { background: #30343a; }
+.lgtech button:active, .lgtech button:checked { background: #3a3f46; }
+.lgtech button:disabled { color: #6b727b; background: #1a1c20; }
+.lgtech button.flat { background: transparent; }
+.lgtech button.flat:hover { background: #24272c; }
+.lgtech button.primary { background: #00a6e6; color: #001018; }
+.lgtech button.primary:hover { background: #1fbcfa; }
+.lgtech button.primary:disabled { background: #1a1c20; color: #6b727b; }
+.lgtech button.danger { background: #b3263a; color: #fff; }
+.lgtech button.recording { background: #d2283e; color: #fff; }
+.lgtech button:focus-visible, .lgtech entry:focus-within, .lgtech spinbutton:focus-within, .lgtech row:focus-visible, .lgtech switch:focus-visible, .lgtech scale:focus-visible, .lgtech checkbutton:focus-visible, .lgtech link:focus-visible { outline: 2px solid #00b8fc; outline-offset: 1px; }
+.lgtech button.window-button { background: transparent; color: #dfe3e8; padding: 7px; min-width: 18px; min-height: 18px; border-radius: 4px; }
+.lgtech button.window-button:hover { background: #30343a; color: #fff; }
+.lgtech button.window-button.close:hover { background: #d2283e; color: #fff; }
+.lgtech entry, .lgtech spinbutton, .lgtech dropdown > button, .lgtech textview, .lgtech textview text { background: #17191c; color: #eef0f2; border: 1px solid #34393f; border-radius: 3px; box-shadow: none; }
+.lgtech entry { min-height: 34px; padding: 0 10px; }
+.lgtech spinbutton { min-height: 32px; }
+.lgtech spinbutton > button { background: transparent; border: none; padding: 0 8px; }
+.lgtech spinbutton text { background: transparent; border: none; min-height: 30px; }
+.lgtech scale trough { background: #34393f; min-height: 4px; border: none; }
+.lgtech scale highlight { background: #00b8fc; border: none; margin: 0; }
+.lgtech scale slider { background: #fff; border: none; min-width: 16px; min-height: 16px; box-shadow: none; }
+.lgtech switch { background: #3a3f46; border: none; }
+.lgtech switch:checked { background: #00a6e6; }
+.lgtech switch > slider { background: #fff; border: none; box-shadow: none; }
+.lgtech check, .lgtech radio { background: #17191c; border: 1px solid #59606a; box-shadow: none; }
+.lgtech check:checked, .lgtech radio:checked { background: #00a6e6; border-color: #00a6e6; color: #001018; }
+.lgtech popover > contents { background: #1a1c20; color: #eef0f2; border: 1px solid #34393f; border-radius: 4px; padding: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.6); }
+.lgtech popover > arrow { background: #1a1c20; border: 1px solid #34393f; }
+.lgtech list, .lgtech listview { background: transparent; color: #eef0f2; }
+.lgtech scrolledwindow, .lgtech viewport { background: transparent; border: none; }
+.lgtech tooltip, tooltip.background { background: #24272c; color: #eef0f2; }
+
+.dim { color: #9aa1aa; }
+.small { font-size: 12px; }
+.heading { font-size: 18px; font-weight: 700; }
+.brand { font-weight: 800; letter-spacing: 3px; font-size: 15px; }
+.badge { background: #ffc61a; color: #1a1400; border-radius: 3px; padding: 2px 8px; font-size: 11px; font-weight: 800; letter-spacing: 1px; }
+.badge.blue { background: #00a6e6; color: #001018; }
+.badge.grey { background: #34393f; color: #cfd4da; }
+.dot { color: #5d646d; font-size: 11px; }
+.dot.on { color: #3ddc68; }
+.profile-button > button { background: transparent; font-size: 14px; }
+
+.rail { background: #0b0b0d; padding: 8px 6px; }
+.rail button { background: transparent; border-radius: 3px; padding: 10px 4px; color: #aab1ba; min-width: 78px; }
+.rail button label { font-size: 11px; font-weight: 600; }
+.rail button:hover { background: #1a1c20; color: #fff; }
+.rail button:checked { background: #00a6e6; color: #001018; }
+
+.panel { background: #141518; padding: 22px 20px; }
+.panel-title { font-size: 22px; font-weight: 700; }
+.group { color: #9aa1aa; font-size: 11px; font-weight: 700; letter-spacing: 1px; margin-top: 8px; }
+.yellow { color: #ffc61a; }
+.lgtech button.tab { background: transparent; border-radius: 0; padding: 5px 2px; font-size: 12px; letter-spacing: .6px; color: #9aa1aa; border-bottom: 2px solid transparent; }
+.lgtech button.tab:hover { color: #fff; }
+.lgtech button.tab:checked { background: transparent; color: #fff; border-bottom-color: #fff; }
+.tabs flowboxchild { padding: 0; }
+.action-row { border-bottom: 1px solid #212429; padding: 9px 6px; min-height: 18px; }
+.action-row:hover { background: #22262b; }
+.actions .group { margin: 16px 6px 4px 6px; }
+.drag-chip { background: #00a6e6; color: #001018; padding: 8px 14px; border-radius: 3px; font-weight: 700; }
+.lgtech button.grabber { background: transparent; border: 1px dashed #59606a; }
+.lgtech button.grabber.armed { border: 1px solid #00b8fc; color: #00b8fc; }
+
+.stage { background-image: radial-gradient(circle at 50% 45%, #1b1e22, #0b0b0d 62%); }
+.stage-bar { padding: 8px 20px 22px 20px; }
+.stage-pad { padding: 30px; }
+.stage-title { font-size: 20px; letter-spacing: 1.5px; }
+.big-number { font-size: 26px; font-weight: 700; color: #00b8fc; }
+.detail { font-size: 15px; font-weight: 600; }
+.lgtech button.callout { background: transparent; border: none; border-radius: 3px 3px 0 0; padding: 2px 6px 5px 6px; }
+.lgtech button.callout:hover { background: rgba(255,255,255,.07); }
+.callout-title { font-size: 14px; font-weight: 700; }
+.callout-sub { font-size: 11px; font-weight: 400; color: #8b929b; }
+.callout.assigned .callout-title { color: #00b8fc; }
+.lgtech button.callout.selected { background: rgba(0,184,252,.13); }
+.lgtech button.callout.target { background: rgba(0,184,252,.32); }
+.lgtech button.callout.pressed { background: #00a6e6; }
+.callout.pressed .callout-title, .callout.pressed .callout-sub { color: #001018; }
+.segments { background: #1a1c20; border-radius: 3px; }
+.lgtech button.segment { background: transparent; border-radius: 3px; padding: 6px 13px; font-size: 12px; letter-spacing: .5px; color: #9aa1aa; }
+.lgtech button.segment:checked { background: #eef0f2; color: #0b0b0d; }
+.lgtech button.segment:disabled { color: #59606a; }
+.lgtech button.segment:checked:disabled { background: #34393f; color: #9aa1aa; }
+.lgtech button.swatch { background: transparent; padding: 3px; border-radius: 99px; }
+.lgtech button.swatch:hover { background: #3a3f46; }
+
+.page { padding: 26px 30px; }
+.card { background: #17191c; border: 1px solid #212429; border-radius: 4px; padding: 16px 18px; }
+.card.active { border-color: #00a6e6; }
+.step { background: #17191c; border-radius: 3px; padding: 7px 10px; }
+.lgtech row.pick { padding: 9px 8px; border-radius: 3px; }
+.lgtech row.pick:hover { background: #22262b; }
+.lgtech row.pick:selected { background: #00a6e6; color: #001018; }
+.lgtech row.pick:selected .dim { color: #06303f; }
+.chip { background: #24272c; border-radius: 3px; padding: 2px 4px 2px 10px; }
+.lgtech .chip button { padding: 0 4px; background: transparent; min-height: 22px; }
+.banner { background: #3a2f0a; color: #ffe9a8; padding: 10px 20px; }
+.banner.error { background: #43151d; color: #ffd3d9; }
+.toast { background: #2b2f35; border: 1px solid #454b54; padding: 11px 20px; border-radius: 4px; margin-bottom: 26px; font-weight: 600; }
+.toast.error { background: #6b1d2b; border-color: #a33347; color: #fff; }
+.dialog-body { padding: 24px; min-width: 380px; }
+.step spinbutton > button { min-width: 12px; padding: 0 4px; }
+.step button { padding: 6px 9px; }
+
+.lgtech button.row-edit { padding: 2px 6px; min-height: 18px; color: #9aa1aa; }
+.lgtech entry.macro-name { background: transparent; border: 1px solid transparent; border-bottom-color: #34393f; font-size: 22px; font-weight: 700; padding: 2px 4px; }
+.lgtech button.tile { background: #1f2226; min-width: 104px; min-height: 104px; border-radius: 3px; padding: 0; }
+.lgtech button.tile:hover { background: #00a6e6; color: #001018; }
+.tile-title { font-weight: 700; font-size: 13px; letter-spacing: .5px; }
+.lgtech button.kind { background: #1f2226; padding: 6px; min-width: 20px; }
+.lgtech button.kind:checked { background: rgba(0,184,252,.16); border-color: #00b8fc; color: #fff; }
+.lgtech menubutton.options > button { background: transparent; font-size: 12px; font-weight: 600; letter-spacing: .5px; }
+.options-body { padding: 8px; }
+.options-body checkbutton label { font-size: 12px; font-weight: 600; letter-spacing: .4px; }
+.lgtech button.plus { background: #30343a; min-width: 30px; min-height: 30px; padding: 5px; }
+.lgtech button.plus:hover { background: #00a6e6; color: #001018; }
+.lgtech button.adder { padding: 5px 12px; min-height: 22px; font-size: 12px; font-weight: 700; letter-spacing: .5px; color: #fff; }
+.lgtech button.adder.record { background: #8e0f2c; } .lgtech button.adder.record:hover { background: #b8173b; }
+.lgtech button.adder.text { background: #7a5b00; } .lgtech button.adder.text:hover { background: #9c7500; }
+.lgtech button.adder.action { background: #8c3b00; } .lgtech button.adder.action:hover { background: #b34c00; }
+.lgtech button.adder.launch { background: #6d737b; } .lgtech button.adder.launch:hover { background: #888f98; }
+.lgtech button.adder.system { background: #3d434b; } .lgtech button.adder.system:hover { background: #545b65; }
+.lgtech button.adder.delay { background: #3f4468; } .lgtech button.adder.delay:hover { background: #545a88; }
+.lgtech menubutton.step-chip > button { min-width: 18px; min-height: 26px; padding: 5px 11px; border-radius: 3px; font-weight: 700; border: 2px solid transparent; }
+.lgtech menubutton.step-chip.key > button { background: #7a0f29; }
+.lgtech menubutton.step-chip.mouse > button { background: transparent; padding: 3px 4px; }
+.lgtech menubutton.step-chip.text > button { background: #7a5b00; }
+.lgtech menubutton.step-chip.launch > button { background: #5d636b; }
+.lgtech menubutton.step-chip.delay > button { background: #3f4468; }
+.lgtech menubutton.step-chip > button:hover { border-color: #9aa1aa; }
+.lgtech menubutton.step-chip.chosen > button { border-color: #00b8fc; }
+.lgtech menubutton.gap > button { background: transparent; color: #9aa1aa; font-size: 11px; padding: 2px 2px; min-height: 18px; }
+.lgtech menubutton.gap > button:hover { color: #fff; }

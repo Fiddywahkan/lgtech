@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=LGTECH
+GenericName=Mouse Settings
+Comment=Buttons, macros, DPI and lighting for Logitech G mice
+Exec=@BIN@
+Icon=io.github.fiddywahkan.lgtech
+Terminal=false
+StartupNotify=true
+StartupWMClass=io.github.fiddywahkan.lgtech
+Categories=Settings;HardwareSettings;GTK;
+Keywords=logitech;mouse;g502;ghub;remap;macro;dpi;rgb;

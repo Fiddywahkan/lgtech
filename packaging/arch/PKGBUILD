@@ -1,0 +1,16 @@
+# Untested: written for contributors on Arch to check and maintain.
+pkgname=lgtech
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="Buttons, macros, DPI and lighting for Logitech G mice"
+arch=(any)
+url="https://github.com/Fiddywahkan/lgtech"
+license=(MIT)
+depends=(python python-gobject python-cairo python-evdev gtk4 librsvg hicolor-icon-theme)
+source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
+sha256sums=(SKIP) # fill in with updpkgsums once the release exists
+
+package() {
+  cd "$pkgname-$pkgver"
+  ./install.sh --stage "$pkgdir"
+}

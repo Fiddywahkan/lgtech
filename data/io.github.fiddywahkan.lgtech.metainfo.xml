@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.fiddywahkan.lgtech</id>
+  <name>LGTECH</name>
+  <summary>Buttons, macros, DPI and lighting for Logitech G mice</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.fiddywahkan"><name>LGTECH contributors</name></developer>
+  <description>
+    <p>Set up a Logitech gaming mouse on Linux, including the DPI, sniper and profile buttons that other tools cannot see.</p>
+    <ul>
+      <li>Assign keys, shortcuts, media controls and macros by dragging them onto your mouse</li>
+      <li>Record macros with real timing, including hold, toggle and sequence macros</li>
+      <li>Set DPI speeds, DPI Shift, report rate and lighting</li>
+      <li>Switch profiles automatically with the active application</li>
+    </ul>
+    <p>LGTECH is not affiliated with Logitech.</p>
+  </description>
+  <launchable type="desktop-id">io.github.fiddywahkan.lgtech.desktop</launchable>
+  <url type="homepage">https://github.com/Fiddywahkan/lgtech</url>
+  <url type="bugtracker">https://github.com/Fiddywahkan/lgtech/issues</url>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="1.0.0" date="2026-12-26"/></releases>
+</component>

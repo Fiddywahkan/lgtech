@@ -1,0 +1,26 @@
+name: Check
+on:
+  push: {branches: [main]}
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - image: fedora:latest
+            setup: dnf -y install make python3-gobject python3-cairo python3-evdev gtk4 librsvg2 xorg-x11-server-Xvfb desktop-file-utils appstream systemd-udev google-noto-sans-fonts
+          - image: ubuntu:24.04
+            setup: apt-get update && apt-get -y install make python3-gi python3-gi-cairo python3-evdev gir1.2-gtk-4.0 librsvg2-common xvfb xauth desktop-file-utils appstream udev fonts-noto-core
+    runs-on: ubuntu-latest
+    container: ${{ matrix.image }}
+    timeout-minutes: 15
+    steps:
+      - run: ${{ matrix.setup }}
+        env: {DEBIAN_FRONTEND: noninteractive}
+      - uses: actions/checkout@v7
+        with: {persist-credentials: false}
+      - run: make check
+      - run: make lint
